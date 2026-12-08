@@ -1,0 +1,259 @@
+{
+  "title": "Catalogo dei corsi di formazione",
+  "description": "Esplora i corsi interni, consulta date e disponibilità e registra nuove proposte formative.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "catalogo-corsi",
+      "title": "Catalogo corsi",
+      "description": "Corsi disponibili con docente, calendario e posti ancora liberi.",
+      "metrics": [
+        {
+          "label": "Corsi attivi",
+          "value": "12"
+        },
+        {
+          "label": "Posti disponibili",
+          "value": "86"
+        }
+      ],
+      "columns": [
+        "Titolo",
+        "Categoria",
+        "Docente",
+        "Date",
+        "Posti disponibili"
+      ],
+      "rows": [
+        [
+          "Scrittura chiara",
+          "Comunicazione",
+          "Lumo Varen",
+          "12/05/2026",
+          "8"
+        ],
+        [
+          "Dati e decisioni",
+          "Competenze digitali",
+          "Vela Neris",
+          "14/05/2026",
+          "6"
+        ],
+        [
+          "Accoglienza efficace",
+          "Servizi",
+          "Nubi Coren",
+          "18/05/2026",
+          "10"
+        ],
+        [
+          "Progettare attività",
+          "Organizzazione",
+          "Sira Lovan",
+          "20/05/2026",
+          "5"
+        ],
+        [
+          "Strumenti collaborativi",
+          "Competenze digitali",
+          "Timo Ravel",
+          "22/05/2026",
+          "12"
+        ],
+        [
+          "Gestire le priorità",
+          "Organizzazione",
+          "Elda Voss",
+          "26/05/2026",
+          "7"
+        ],
+        [
+          "Comunicazione accessibile",
+          "Comunicazione",
+          "Miro Selan",
+          "28/05/2026",
+          "9"
+        ],
+        [
+          "Facilitare riunioni",
+          "Servizi",
+          "Lira Noven",
+          "03/06/2026",
+          "4"
+        ]
+      ],
+      "form": [
+        "Titolo",
+        "Categoria",
+        "Docente",
+        "Date",
+        "Posti disponibili"
+      ]
+    },
+    {
+      "id": "calendario-formativo",
+      "title": "Calendario formativo",
+      "description": "Prossime edizioni ordinate per data, con sede e durata.",
+      "metrics": [
+        {
+          "label": "Edizioni in programma",
+          "value": "8"
+        },
+        {
+          "label": "Ore complessive",
+          "value": "32"
+        }
+      ],
+      "columns": [
+        "Data",
+        "Corso",
+        "Orario",
+        "Sede",
+        "Durata"
+      ],
+      "rows": [
+        [
+          "12/05/2026",
+          "Scrittura chiara",
+          "09:00–13:00",
+          "Aula Lume",
+          "4 ore"
+        ],
+        [
+          "14/05/2026",
+          "Dati e decisioni",
+          "09:30–13:30",
+          "Sala Vela",
+          "4 ore"
+        ],
+        [
+          "18/05/2026",
+          "Accoglienza efficace",
+          "09:00–13:00",
+          "Aula Nubi",
+          "4 ore"
+        ],
+        [
+          "20/05/2026",
+          "Progettare attività",
+          "14:00–18:00",
+          "Sala Lume",
+          "4 ore"
+        ],
+        [
+          "22/05/2026",
+          "Strumenti collaborativi",
+          "09:00–13:00",
+          "Aula Vela",
+          "4 ore"
+        ],
+        [
+          "26/05/2026",
+          "Gestire le priorità",
+          "09:30–13:30",
+          "Sala Nubi",
+          "4 ore"
+        ],
+        [
+          "28/05/2026",
+          "Comunicazione accessibile",
+          "09:00–13:00",
+          "Aula Lume",
+          "4 ore"
+        ],
+        [
+          "03/06/2026",
+          "Facilitare riunioni",
+          "14:00–18:00",
+          "Sala Vela",
+          "4 ore"
+        ]
+      ],
+      "form": [
+        "Data",
+        "Corso",
+        "Orario",
+        "Sede",
+        "Durata"
+      ]
+    },
+    {
+      "id": "docenti-e-competenze",
+      "title": "Docenti e competenze",
+      "description": "Docenti interni e ambiti formativi in cui contribuiscono.",
+      "metrics": [
+        {
+          "label": "Docenti coinvolti",
+          "value": "8"
+        },
+        {
+          "label": "Ambiti formativi",
+          "value": "4"
+        }
+      ],
+      "columns": [
+        "Docente",
+        "Organizzazione",
+        "Competenza",
+        "Corsi in catalogo"
+      ],
+      "rows": [
+        [
+          "Lumo Varen",
+          "Collettivo Lume",
+          "Comunicazione scritta",
+          "Scrittura chiara"
+        ],
+        [
+          "Vela Neris",
+          "Studio Neris",
+          "Analisi dei dati",
+          "Dati e decisioni"
+        ],
+        [
+          "Nubi Coren",
+          "Officina Coren",
+          "Accoglienza",
+          "Accoglienza efficace"
+        ],
+        [
+          "Sira Lovan",
+          "Atelier Lovan",
+          "Progettazione",
+          "Progettare attività"
+        ],
+        [
+          "Timo Ravel",
+          "Laboratorio Ravel",
+          "Collaborazione digitale",
+          "Strumenti collaborativi"
+        ],
+        [
+          "Elda Voss",
+          "Gruppo Voss",
+          "Organizzazione del lavoro",
+          "Gestire le priorità"
+        ],
+        [
+          "Miro Selan",
+          "Spazio Selan",
+          "Accessibilità comunicativa",
+          "Comunicazione accessibile"
+        ],
+        [
+          "Lira Noven",
+          "Centro Noven",
+          "Facilitazione",
+          "Facilitare riunioni"
+        ]
+      ],
+      "form": [
+        "Docente",
+        "Organizzazione",
+        "Competenza",
+        "Corsi in catalogo"
+      ]
+    }
+  ],
+  "layout": "schede"
+}
